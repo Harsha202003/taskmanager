@@ -1,0 +1,19 @@
+# Node modules
+node_modules
+task-manager-api/node_modules
+task-manager-web/node_modules
+
+# Next build
+.next
+task-manager-web/.next
+
+# Environment files
+.env
+task-manager-api/.env
+
+# Prisma database
+prisma/dev.db
+task-manager-api/prisma/dev.db
+
+# Logs
+npm-debug.log*
